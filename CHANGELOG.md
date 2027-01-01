@@ -1,5 +1,11 @@
 # Cobalt Studio release notes
 
+## v2.0.13
+- Removes the server welcome card controls and Instagram analyzer from Cobalt Studio and the bot.
+- Adds a Discord-style rules preview and a direct Post rules action in the dashboard.
+- Adds configurable automatic Cobalt Studio release cards with an optional everyone mention.
+- Refreshes the Cobalt Studio download page.
+
 ## v2.0.12
 - Adds configurable Cobalt join welcome cards with image uploads and live previews.
 - Adds saved server rules and ticket panel setup from the dashboard, with image uploads and previews.
