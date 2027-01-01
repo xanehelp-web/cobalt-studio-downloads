@@ -1,5 +1,11 @@
 # Cobalt Studio release notes
 
+## v2.0.11
+- Routes uninstall through a hidden Windows Script Host launcher to avoid a PowerShell console flash.
+- Shows Installed/Uninstalled briefly before setup and uninstall windows close automatically.
+- Makes only the Continue button resume a remembered Discord account.
+
+
 ## v2.0.10
 - Hides the PowerShell host window when Windows launches the uninstaller.
 - Closes the uninstall UI automatically after removal is scheduled.
