@@ -1,5 +1,10 @@
 # Cobalt Studio release notes
 
+## v2.0.12
+- Adds configurable Cobalt join welcome cards with image uploads and live previews.
+- Adds saved server rules and ticket panel setup from the dashboard, with image uploads and previews.
+- Includes matching bot support for the new dashboard settings.
+
 ## v2.0.11
 - Routes uninstall through a hidden Windows Script Host launcher to avoid a PowerShell console flash.
 - Shows Installed/Uninstalled briefly before setup and uninstall windows close automatically.
