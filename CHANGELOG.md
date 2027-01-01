@@ -1,0 +1,10 @@
+# Cobalt Studio release notes
+
+## v2.0.6
+- Added an in-app check for the latest published Cobalt Studio release.
+- The app shows an update notice and opens the signed-official download page when an update is ready.
+- The app closes before setup starts, so Windows can replace its installed files.
+
+## v2.0.5
+- Added a Windows uninstall entry and Start menu uninstall shortcut.
+- Added a visible setup step and a branded Discord sign-in completion screen.
