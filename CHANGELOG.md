@@ -1,5 +1,10 @@
 # Cobalt Studio release notes
 
+## v2.0.9
+- Added a branded uninstall window with an explicit Uninstall button and progress feedback.
+- Removed the release/checksum link from the download landing page.
+
+
 ## v2.0.8
 - Replaced PowerShell BackgroundWorker installation with a separate worker process to prevent missing-runspace errors.
 - Kept the setup UI responsive with progress updates from the installer process.
