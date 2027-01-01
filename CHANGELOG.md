@@ -1,5 +1,11 @@
 # Cobalt Studio release notes
 
+## v2.0.10
+- Hides the PowerShell host window when Windows launches the uninstaller.
+- Closes the uninstall UI automatically after removal is scheduled.
+- Explicitly hides and closes setup before launching Cobalt Studio.
+
+
 ## v2.0.9
 - Added a branded uninstall window with an explicit Uninstall button and progress feedback.
 - Removed the release/checksum link from the download landing page.
