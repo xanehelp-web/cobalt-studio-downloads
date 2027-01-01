@@ -1,5 +1,10 @@
 # Cobalt Studio release notes
 
+## v2.0.8
+- Replaced PowerShell BackgroundWorker installation with a separate worker process to prevent missing-runspace errors.
+- Kept the setup UI responsive with progress updates from the installer process.
+
+
 ## v2.0.7
 - Installer now records detailed setup logs and displays readable error details when a setup step fails.
 
